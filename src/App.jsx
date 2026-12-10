@@ -6,6 +6,7 @@ import { ContactSection } from './sections/ContactSection';
 import { FooterSection } from './sections/FooterSection';
 import { HeroSection } from './sections/HeroSection';
 import { ProjectsSection } from './sections/ProjectsSection';
+import { ResumeSection } from './sections/ResumeSection';
 import { SkillsSection } from './sections/SkillsSection';
 import { TrajectorySection } from './sections/TrajectorySection';
 import { useActiveSection } from './hooks/useActiveSection';
@@ -17,6 +18,7 @@ const NAV_LINKS = [
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
   { id: 'experience', label: 'Experience' },
+  { id: 'resume', label: 'Resume' },
   { id: 'contact', label: 'Contact' },
 ];
 
@@ -67,6 +69,7 @@ export default function App() {
           <SkillsSection />
           <ProjectsSection />
           <TrajectorySection />
+          <ResumeSection />
           <ContactSection />
         </main>
       ) : (

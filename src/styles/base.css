@@ -309,11 +309,34 @@ button {
   font-size: var(--text-sm);
   font-weight: 500;
   color: var(--text-secondary);
+  overflow-wrap: anywhere;
   transition: color var(--duration-fast) var(--ease-standard);
 }
 
 .meta-link:hover {
   color: var(--accent);
+}
+
+@media (max-width: 639px) {
+  .btn:not(.btn--sm) {
+    min-height: 44px;
+  }
+
+  .btn--sm {
+    min-height: 40px;
+  }
+
+  .icon-button {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (max-width: 360px) {
+  .btn {
+    white-space: normal;
+    text-align: center;
+  }
 }
 
 /* Subtle Scroll Reveal */

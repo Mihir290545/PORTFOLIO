@@ -17,7 +17,7 @@ export function Header({ navLinks, activeSection, theme, onToggleTheme, menuOpen
     };
 
     const handleResize = () => {
-      if (window.innerWidth >= 920) {
+      if (window.innerWidth >= 960) {
         setMenuOpen(false);
       }
     };
