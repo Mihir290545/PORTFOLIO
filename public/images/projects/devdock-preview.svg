@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#0D1320"/>
+  <!-- Top Studio Bar -->
+  <rect width="960" height="52" fill="#131B2E"/>
+  <rect y="51" width="960" height="1" fill="#23304C"/>
+  <rect x="20" y="14" width="24" height="24" rx="6" fill="#2563EB"/>
+  <path d="M28 21l5 5-5 5M34 31h4" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="54" y="31" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">DevDock</text>
+  <rect x="122" y="17" width="84" height="18" rx="4" fill="#1E293B"/>
+  <text x="131" y="29" fill="#93C5FD" font-family="monospace" font-size="10">API STUDIO</text>
+  <rect x="740" y="13" width="130" height="26" rx="6" fill="#1B253B" stroke="#2D3B59"/>
+  <text x="754" y="30" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="11">Env: Development</text>
+  <rect x="884" y="13" width="56" height="26" rx="6" fill="#1B253B" stroke="#2D3B59"/>
+  <text x="895" y="30" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">Auth</text>
+
+  <!-- Left Collections Sidebar -->
+  <rect y="52" width="228" height="548" fill="#101726"/>
+  <rect x="227" y="52" width="1" height="548" fill="#23304C"/>
+  <rect x="16" y="68" width="94" height="26" rx="5" fill="#1D4ED8"/>
+  <text x="32" y="85" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">Collections</text>
+  <rect x="116" y="68" width="94" height="26" rx="5" fill="#162035"/>
+  <text x="142" y="85" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">History</text>
+
+  <rect x="16" y="106" width="194" height="28" rx="5" fill="#0B101B" stroke="#23304C"/>
+  <text x="28" y="124" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="11">Search endpoints...</text>
+
+  <rect x="16" y="146" width="58" height="24" rx="5" fill="#1E293B"/>
+  <text x="27" y="162" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="11">+ New</text>
+  <rect x="82" y="146" width="60" height="24" rx="5" fill="#162035" stroke="#23304C"/>
+  <text x="94" y="162" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">Export</text>
+  <rect x="150" y="146" width="60" height="24" rx="5" fill="#162035" stroke="#23304C"/>
+  <text x="162" y="162" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11">Import</text>
+
+  <!-- Endpoint list -->
+  <text x="18" y="198" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">USER SERVICE API</text>
+  <rect x="16" y="210" width="194" height="30" rx="5" fill="#1B2742"/>
+  <text x="26" y="229" fill="#34D399" font-family="monospace" font-size="10" font-weight="700">GET</text>
+  <text x="58" y="229" fill="#F1F5F9" font-family="monospace" font-size="11">/todos/1</text>
+
+  <rect x="16" y="246" width="194" height="30" rx="5" fill="#131B2E"/>
+  <text x="26" y="265" fill="#60A5FA" font-family="monospace" font-size="10" font-weight="700">POST</text>
+  <text x="64" y="265" fill="#CBD5E1" font-family="monospace" font-size="11">/auth/token</text>
+
+  <rect x="16" y="282" width="194" height="30" rx="5" fill="#131B2E"/>
+  <text x="26" y="301" fill="#FBBF24" font-family="monospace" font-size="10" font-weight="700">PUT</text>
+  <text x="58" y="301" fill="#CBD5E1" font-family="monospace" font-size="11">/users/profile</text>
+
+  <rect x="16" y="318" width="194" height="30" rx="5" fill="#131B2E"/>
+  <text x="26" y="337" fill="#F87171" font-family="monospace" font-size="10" font-weight="700">DEL</text>
+  <text x="58" y="337" fill="#CBD5E1" font-family="monospace" font-size="11">/sessions/42</text>
+
+  <!-- Main Workspace -->
+  <!-- Request URL Bar -->
+  <rect x="248" y="70" width="90" height="38" rx="6" fill="#162035" stroke="#2D3B59"/>
+  <text x="272" y="94" fill="#34D399" font-family="monospace" font-size="12" font-weight="700">GET</text>
+
+  <rect x="346" y="70" width="430" height="38" rx="6" fill="#0B101B" stroke="#2D3B59"/>
+  <text x="360" y="94" fill="#E2E8F0" font-family="monospace" font-size="12">https://jsonplaceholder.typicode.com/todos/1</text>
+
+  <rect x="786" y="70" width="76" height="38" rx="6" fill="#2563EB"/>
+  <text x="808" y="94" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">Send</text>
+
+  <rect x="870" y="70" width="68" height="38" rx="6" fill="#162035" stroke="#2D3B59"/>
+  <text x="888" y="94" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="12">Save</text>
+
+  <!-- Request Tabs -->
+  <text x="254" y="136" fill="#60A5FA" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">Params</text>
+  <rect x="250" y="144" width="50" height="2" fill="#60A5FA"/>
+  <text x="322" y="136" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="12">Headers</text>
+  <text x="394" y="136" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="12">Body</text>
+  <text x="448" y="136" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="12">Auth</text>
+  <text x="502" y="136" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="12">Tests</text>
+  <rect x="248" y="146" width="690" height="1" fill="#23304C"/>
+
+  <!-- Key-value table -->
+  <rect x="248" y="160" width="690" height="114" rx="8" fill="#101726" stroke="#23304C"/>
+  <text x="268" y="184" fill="#64748B" font-family="monospace" font-size="11">KEY</text>
+  <text x="470" y="184" fill="#64748B" font-family="monospace" font-size="11">VALUE</text>
+  <rect x="248" y="194" width="690" height="1" fill="#1E293B"/>
+  <text x="268" y="218" fill="#E2E8F0" font-family="monospace" font-size="12">Accept</text>
+  <text x="470" y="218" fill="#93C5FD" font-family="monospace" font-size="12">application/json</text>
+  <rect x="248" y="232" width="690" height="1" fill="#1E293B"/>
+  <text x="268" y="256" fill="#E2E8F0" font-family="monospace" font-size="12">Authorization</text>
+  <text x="470" y="256" fill="#94A3B8" font-family="monospace" font-size="12">Bearer {{api_token}}</text>
+
+  <!-- Response Analyzer -->
+  <rect x="248" y="294" width="690" height="284" rx="8" fill="#101726" stroke="#23304C"/>
+  <text x="266" y="322" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600">Response Body</text>
+  <text x="380" y="322" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="12">Headers (6)</text>
+  <text x="470" y="322" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="12">Test Results (2/2)</text>
+
+  <!-- Status Metrics Pills -->
+  <rect x="652" y="305" width="76" height="22" rx="4" fill="#064E3B"/>
+  <text x="662" y="320" fill="#34D399" font-family="monospace" font-size="11" font-weight="700">200 OK</text>
+  <rect x="736" y="305" width="72" height="22" rx="4" fill="#1E293B"/>
+  <text x="748" y="320" fill="#93C5FD" font-family="monospace" font-size="11">142 ms</text>
+  <rect x="816" y="305" width="104" height="22" rx="4" fill="#1E293B"/>
+  <text x="828" y="320" fill="#CBD5E1" font-family="monospace" font-size="11">83 B · JSON</text>
+
+  <rect x="248" y="338" width="690" height="1" fill="#23304C"/>
+
+  <!-- Formatted JSON output -->
+  <text x="270" y="370" fill="#94A3B8" font-family="monospace" font-size="13">{</text>
+  <text x="292" y="398" fill="#93C5FD" font-family="monospace" font-size="13">"userId"</text>
+  <text x="364" y="398" fill="#94A3B8" font-family="monospace" font-size="13">: </text>
+  <text x="380" y="398" fill="#FBBF24" font-family="monospace" font-size="13">1,</text>
+  <text x="292" y="426" fill="#93C5FD" font-family="monospace" font-size="13">"id"</text>
+  <text x="332" y="426" fill="#94A3B8" font-family="monospace" font-size="13">: </text>
+  <text x="348" y="426" fill="#FBBF24" font-family="monospace" font-size="13">1,</text>
+  <text x="292" y="454" fill="#93C5FD" font-family="monospace" font-size="13">"title"</text>
+  <text x="356" y="454" fill="#94A3B8" font-family="monospace" font-size="13">: </text>
+  <text x="372" y="454" fill="#34D399" font-family="monospace" font-size="13">"delectus aut autem",</text>
+  <text x="292" y="482" fill="#93C5FD" font-family="monospace" font-size="13">"completed"</text>
+  <text x="388" y="482" fill="#94A3B8" font-family="monospace" font-size="13">: </text>
+  <text x="404" y="482" fill="#F472B6" font-family="monospace" font-size="13">false</text>
+  <text x="270" y="510" fill="#94A3B8" font-family="monospace" font-size="13">}</text>
+  <text x="270" y="554" fill="#64748B" font-family="monospace" font-size="11">cURL export · Collection sync · Environment interpolation</text>
+</svg>

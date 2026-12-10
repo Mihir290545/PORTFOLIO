@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+
+# Local runtime storage (SQLite fallback / rate-limit state / logs)
+backend/storage/*.sqlite
+backend/storage/*.log
+backend/storage/ratelimit/
+backend/storage/sessions/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
