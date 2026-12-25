@@ -1,0 +1,36 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block dotfiles
+    RewriteRule (^\.|/\.) - [F,L]
+
+    # Allow existing files and directories
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Front controller
+    RewriteRule ^ index.php [L]
+</IfModule>
+
+Options -Indexes
+
+# Disable PHP execution in uploads directory
+<IfModule mod_php.c>
+    <FilesMatch "\.(php|phtml|php3|php4|php5|php7|php8|phar)$">
+        <If "%{REQUEST_URI} =~ m#^/assets/uploads/#">
+            SetHandler none
+        </If>
+    </FilesMatch>
+</IfModule>
+
+# Browser caching for static assets
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType image/webp "access plus 6 months"
+    ExpiresByType image/png "access plus 6 months"
+    ExpiresByType image/jpeg "access plus 6 months"
+    ExpiresByType image/svg+xml "access plus 6 months"
+    ExpiresByType image/x-icon "access plus 1 year"
+</IfModule>
